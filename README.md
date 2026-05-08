@@ -1,70 +1,42 @@
-# Getting Started with Create React App
+TASK MANAGEMENT SYSTEM - MERN STACK
+--------------------------------------------------
+Developed by: Pujitha Podatharapu
+Role: B.Tech Student (AI/ML)
+Project Goal: Technical Assessment for Ethara Ai
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+1. PROJECT OVERVIEW
+This is a full-stack Task Management application designed with Role-Based Access Control (RBAC). 
+The system provides a secure environment for task distribution, tracking, and completion.
 
-## Available Scripts
+2. LIVE DEPLOYMENT LINKS
+- Frontend (Live App): https://task-manager-frontend-production-7f98.up.railway.app/
+- Backend (API): task-manager-backend-production-ebbc.up.railway.app
 
-In the project directory, you can run:
+3. TECH STACK
+- Frontend: React.js, Axios
+- Backend: Node.js, Express.js
+- Database: MongoDB Atlas (Cloud)
+- Authentication: JSON Web Tokens (JWT) & Bcrypt.js
+- Deployment: Railway (Cloud Platform)
 
-### `npm start`
+4. CORE FEATURES
+- Role-Based Access Control (RBAC):
+  * Admin: Full visibility to assign tasks to specific members.
+  * Member: Restricted view; can only see and manage tasks assigned to them.
+- Secure Authentication: Password hashing with Bcrypt and session management via JWT.
+- Input Validation: Implemented Regex-based validation for secure data entry.
+- Cloud Infrastructure: Connected to a managed MongoDB Atlas cluster with global IP access.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+5. DEMO INSTRUCTIONS
+1. Visit the Frontend Live Link.
+2. Sign up a 'Member' user first.
+3. Sign up an 'Admin' user.
+4. Log in as Admin -> You will see the Member in the dropdown. Assign them a task.
+5. Log in as Member -> Verify the task is visible and update its status to 'Completed'.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+6. REPOSITORY LINKS
+- Frontend Repo: https://github.com/pujithapuji123/task-manager-frontend
+- Backend Repo: https://github.com/pujithapuji123/task-manager-backend
 
-### `npm test`
-
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
-
-### `npm run build`
-
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+--------------------------------------------------
+Final submission for technical selection.
